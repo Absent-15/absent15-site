@@ -1,50 +1,49 @@
-
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ABSENT-15</title>
+<title>RECORD 015</title>
 <style>
 * { box-sizing: border-box; }
 body {
   margin: 0;
   background: #050505;
-  color: #eee;
+  color: #ddd;
   font-family: "Courier New", monospace;
   min-height: 100vh;
   display: grid;
   place-items: center;
 }
 main {
-  width: min(700px, 90%);
-  text-align: center;
+  width: min(650px, 88%);
+  border: 1px solid #292929;
+  padding: 35px;
 }
-.logo {
-  font-size: clamp(80px, 18vw, 150px);
-  font-weight: bold;
-  letter-spacing: -10px;
-}
-.slash { color: #d71920; }
-h1 { letter-spacing: 12px; font-size: 20px; }
-.line {
-  height: 2px;
-  background: #d71920;
-  margin: 30px 0;
-}
-p { color: #888; font-size: 13px; }
-.status { color: #ddd; letter-spacing: 3px; }
+.top { color: #777; font-size: 12px; }
+h1 { font-size: 24px; letter-spacing: 5px; }
+.line { height: 1px; background: #b71920; margin: 25px 0; }
+p { font-size: 13px; line-height: 1.8; }
+.warning { color: #b71920; }
+footer { margin-top: 40px; color: #555; font-size: 11px; }
 </style>
 </head>
 <body>
 <main>
-  <div class="logo">A<span class="slash">/</span>15</div>
-  <h1>ABSENT-15</h1>
-  <div class="line"></div>
-  <p class="status">ARCHIVE INDEX: 015</p>
-  <p>PUBLIC ACCESS ENABLED.</p>
-  <p>SOME RECORDS ARE INCOMPLETE.</p>
-  <p>SOME RECORDS HAVE NO ORIGIN.</p>
+<div class="top">ABSENT-15 / ARCHIVE SYSTEM</div>
+<div class="line"></div>
+<h1>RECORD_015</h1>
+<p>STATUS: <span class="warning">INCOMPLETE</span></p>
+<p>ORIGIN: UNKNOWN</p>
+<p>DATE: NOT FOUND</p>
+<div class="line"></div>
+<p>The record was not created.</p>
+<p>It was already here.</p>
+<p>Do not search for the original.</p>
+<p class="warning">There is no original.</p>
+<footer>ARCHIVE INDEX: 015 / END OF RECORD</footer>
 </main>
 </body>
 </html>
+```
